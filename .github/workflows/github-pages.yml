@@ -27,7 +27,7 @@ jobs:
       - run: npm test
       - run: npx tsc -b && npx vite build --outDir dist-pages
         env:
-          VITE_AN_THONG_TIN_DON_VI: '1'
+          VITE_AN_THONG_TIN_DON_VI: '0'
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist-pages
